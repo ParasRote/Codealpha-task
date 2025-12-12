@@ -1,0 +1,7 @@
+Stock Portfolio Summary
+-----------------------
+AAPL - Qty: 60, Value: 10800
+TSLA - Qty: 87, Value: 21750
+MSFT - Qty: 30, Value: 9600
+
+Total Investment Value: 42150
